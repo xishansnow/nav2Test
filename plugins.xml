@@ -1,0 +1,5 @@
+<library path="mo_global_planner">
+  <class type="mo_global_planner::MoGlobalPlanner" base_class_type="nav2_core::GlobalPlanner">
+    <description>Multi-Objective A* Global Planner with Pareto front search</description>
+  </class>
+</library>

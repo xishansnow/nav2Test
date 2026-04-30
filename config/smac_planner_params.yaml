@@ -1,0 +1,81 @@
+/**:
+  ros__parameters:
+    # ========== SmacPlanner2D ==========
+    SmacPlanner2D:
+      plugin: nav2_smac_planner/SmacPlanner2D
+      tolerance: 0.5
+      max_iterations: 20000
+      max_planning_time: 5.0
+      max_on_approach_iterations: 1000
+      terminal_checking_interval: 5000
+      allow_unknown: false
+      downsample_costmap: false
+      downsampling_factor: 1
+      cost_travel_multiplier: 2.0
+      use_final_approach_orientation: false
+      smoother:
+        max_time: 2.0
+        w_data: 0.2
+        w_smooth: 0.4
+        tolerance: 1.0e-10
+        do_refinement: true
+        refinement_num: 2
+
+    # ========== SmacPlannerHybrid ==========
+    SmacPlannerHybrid:
+      plugin: nav2_smac_planner/SmacPlannerHybrid
+      tolerance: 0.5
+      max_iterations: 20000
+      max_planning_time: 5.0
+      max_on_approach_iterations: 1000
+      terminal_checking_interval: 5000
+      allow_unknown: false
+      downsample_costmap: false
+      downsampling_factor: 1
+      angle_quantization_bins: 72
+      lookup_table_size: 20.0
+      minimum_turning_radius: 0.5
+      motion_model_for_search: "DUBIN"
+      analytic_expansion_ratio: 3.5
+      analytic_expansion_max_length: 3.0
+      analytic_expansion_max_cost: 200.0
+      analytic_expansion_max_cost_override: true
+      retrospective_penalty: 0.015
+      smoother:
+        max_time: 2.0
+        w_data: 0.2
+        w_smooth: 0.4
+        tolerance: 1.0e-10
+        do_refinement: true
+        refinement_num: 2
+
+    # ========== SmacPlannerLattice ==========
+    SmacPlannerLattice:
+      plugin: nav2_smac_planner/SmacPlannerLattice
+      tolerance: 0.5
+      max_iterations: 20000
+      max_planning_time: 5.0
+      max_on_approach_iterations: 1000
+      terminal_checking_interval: 5000
+      allow_unknown: false
+      lookup_table_size: 20.0
+      allow_reverse_expansion: false
+      analytic_expansion_ratio: 3.5
+      analytic_expansion_max_length: 3.0
+      analytic_expansion_max_cost: 200.0
+      analytic_expansion_max_cost_override: true
+      cache_obstacle_heuristic: true
+      change_penalty: 0.1
+      cost_penalty: 2.0
+      non_straight_penalty: 1.2
+      retrospective_penalty: 0.015
+      reverse_penalty: 2.0
+      rotation_penalty: 0.5
+      lattice_filepath: ""
+      smoother:
+        max_time: 2.0
+        w_data: 0.2
+        w_smooth: 0.4
+        tolerance: 1.0e-10
+        do_refinement: true
+        refinement_num: 2
